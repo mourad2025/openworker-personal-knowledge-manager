@@ -1,0 +1,55 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# Local OpenWorker and application state
+.config/
+.coworker/local/
+.openworker/
+
+# Private knowledge-base content
+Personal-Knowledge/
+private/
+private-notes/
+99-INBOX/
+
+# Logs and runtime output
+*.log
+logs/
+*.out
+
+# Local databases and indexes
+*.db
+*.sqlite
+*.sqlite3
+*.sqlitedb
+*.index
+
+# Temporary and generated files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.tmp/
+tmp/
+temp/
+build/
+dist/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE metadata
+.vscode/
+.idea/
+*.code-workspace
